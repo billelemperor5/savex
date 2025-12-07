@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaveX - تحميل الفيديوهات بذكاء</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" class="lang-btn active" id="btn-ar">العربية</button>
+        <button onclick="switchLanguage('fr')" class="lang-btn" id="btn-fr">Français</button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="SaveX Logo" class="hero-logo">
+                    <div class="logo-glow"></div>
+                </div>
+                <h1 class="hero-title">SaveX</h1>
+                <p class="hero-subtitle" data-ar="تحميل الفيديوهات بذكاء" data-fr="Téléchargement vidéo intelligent">تحميل الفيديوهات بذكاء</p>
+                <p class="hero-description" data-ar="حمّل فيديوهات TikTok و YouTube بجودة عالية وبدون علامة مائية" data-fr="Téléchargez des vidéos TikTok et YouTube en haute qualité sans filigrane">حمّل فيديوهات TikTok و YouTube بجودة عالية وبدون علامة مائية</p>
+                <a href="https://www.mediafire.com/file/yoivxds2szjlo31/app-release.apk/file" class="download-btn" target="_blank">
+                    <i class="fab fa-android"></i>
+                    <span data-ar="تحميل التطبيق" data-fr="Télécharger l'application">تحميل التطبيق</span>
+                </a>
+                <div class="platforms">
+                    <span class="platform-badge tiktok"><i class="fab fa-tiktok"></i> TikTok</span>
+                    <span class="platform-badge youtube"><i class="fab fa-youtube"></i> YouTube</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title" data-ar="مميزات التطبيق" data-fr="Fonctionnalités">مميزات التطبيق</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-download"></i></div>
+                    <h3 data-ar="تحميل سريع" data-fr="Téléchargement rapide">تحميل سريع</h3>
+                    <p data-ar="تحميل الفيديوهات بسرعة فائقة" data-fr="Téléchargez des vidéos à grande vitesse">تحميل الفيديوهات بسرعة فائقة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-hd"></i></div>
+                    <h3 data-ar="جودة عالية" data-fr="Haute qualité">جودة عالية</h3>
+                    <p data-ar="اختر الجودة المناسبة لك" data-fr="Choisissez la qualité qui vous convient">اختر الجودة المناسبة لك</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-ban"></i></div>
+                    <h3 data-ar="بدون علامة مائية" data-fr="Sans filigrane">بدون علامة مائية</h3>
+                    <p data-ar="فيديوهات نظيفة بدون أي علامات" data-fr="Vidéos propres sans aucune marque">فيديوهات نظيفة بدون أي علامات</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-music"></i></div>
+                    <h3 data-ar="تحويل لـ MP3" data-fr="Convertir en MP3">تحويل لـ MP3</h3>
+                    <p data-ar="استخرج الصوت من الفيديوهات" data-fr="Extrayez l'audio des vidéos">استخرج الصوت من الفيديوهات</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headphones"></i></div>
+                    <h3 data-ar="تشغيل في الخلفية" data-fr="Lecture en arrière-plan">تشغيل في الخلفية</h3>
+                    <p data-ar="استمع أثناء استخدام تطبيقات أخرى" data-fr="Écoutez en utilisant d'autres applications">استمع أثناء استخدام تطبيقات أخرى</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-share-alt"></i></div>
+                    <h3 data-ar="مشاركة سهلة" data-fr="Partage facile">مشاركة سهلة</h3>
+                    <p data-ar="شارك الفيديوهات مباشرة" data-fr="Partagez des vidéos directement">شارك الفيديوهات مباشرة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="screenshots" id="screenshots">
+        <div class="container">
+            <h2 class="section-title" data-ar="صور التطبيق" data-fr="Captures d'écran">صور التطبيق</h2>
+            <div class="screenshots-carousel">
+                <div class="screenshot-card">
+                    <img src="images/screenshot1.png" alt="Screenshot 1">
+                </div>
+                <div class="screenshot-card">
+                    <img src="images/screenshot2.png" alt="Screenshot 2">
+                </div>
+                <div class="screenshot-card">
+                    <img src="images/screenshot3.png" alt="Screenshot 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section class="developer" id="developer">
+        <div class="container">
+            <h2 class="section-title" data-ar="المطور" data-fr="Développeur">المطور</h2>
+            <div class="developer-card">
+                <div class="developer-header">
+                    <img src="images/developer.png" alt="Billel Bouraba" class="developer-avatar">
+                    <div class="developer-info">
+                        <h3>Billel Bouraba</h3>
+                        <p data-ar="مطور تطبيقات وصانع محتوى تقني" data-fr="Développeur d'applications et créateur de contenu tech">مطور تطبيقات وصانع محتوى تقني</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:billelbarama@gmail.com" class="social-btn email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.facebook.com/billel.bouraba" target="_blank" class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/billel_bouraba" target="_blank" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="download-cta">
+        <div class="container">
+            <h2 data-ar="حمّل SaveX الآن مجاناً!" data-fr="Téléchargez SaveX maintenant gratuitement!">حمّل SaveX الآن مجاناً!</h2>
+            <p data-ar="ابدأ بتحميل فيديوهاتك المفضلة" data-fr="Commencez à télécharger vos vidéos préférées">ابدأ بتحميل فيديوهاتك المفضلة</p>
+            <a href="https://www.mediafire.com/file/yoivxds2szjlo31/app-release.apk/file" class="download-btn large" target="_blank">
+                <i class="fab fa-android"></i>
+                <span data-ar="تحميل APK" data-fr="Télécharger APK">تحميل APK</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="SaveX">
+                    <span>SaveX</span>
+                </div>
+                <p data-ar="© 2024 SaveX - جميع الحقوق محفوظة" data-fr="© 2024 SaveX - Tous droits réservés">© 2024 SaveX - جميع الحقوق محفوظة</p>
+                <p data-ar="صنع بـ ❤️ بواسطة Billel Bouraba" data-fr="Fait avec ❤️ par Billel Bouraba">صنع بـ ❤️ بواسطة Billel Bouraba</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
